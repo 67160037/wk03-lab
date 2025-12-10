@@ -37,7 +37,7 @@ h2 {
 }
 h3 {
   font-size: 1.5em;
-  color: #555;
+  color: #555555;
   margin-top: 20px;
   margin-bottom: 10px;
 }
@@ -61,7 +61,7 @@ CLASS SELECTORS (.)
 /* Intro paragraph */
 .intro {
   font-size: 1.2em;
-  color: #666;
+  color: #666666;
   text-align: center;
   font-style: italic;
   margin-bottom: 30px;
@@ -92,7 +92,7 @@ CLASS SELECTORS (.)
   display: inline-block;
   padding: 10px 20px;
   background-color: #dddddd;
-  color: rgb(0, 0, 0);
+  color: rgb(136, 60, 202);
   text-decoration: none;
   border-radius: 5px;
   transition: all 0.3s ease;
